@@ -223,5 +223,23 @@
         "break_even_price": 151.36485,
         "min_sell_price": 151.36485,
         "sell_details": {}
+    },
+    "buy_sync_159817ee": {
+        "symbol": "EDGEUSDT",
+        "type": "buy",
+        "status": "معلقة - جاري الانتظار",
+        "date": "2026-12-26",
+        "time": "04:11:41.047079",
+        "buy_time": "2026-12-26T04:11:41.047079",
+        "buy_price": 0.2296,
+        "qty": 13.0869,
+        "sellable_qty": 13.0869,
+        "buy_amount_usd": 3.0048,
+        "buy_fee_usd": 0.006,
+        "buy_cost": 3.0048,
+        "total_cost": 3.0048,
+        "break_even_price": 0.23052,
+        "min_sell_price": 0.23052,
+        "sell_details": {}
     }
 }
